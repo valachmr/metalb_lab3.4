@@ -2,8 +2,8 @@ pipeline {
     agent any 
 
     environment {
-        GITHUB_URL = 'https://github.com/miamioh-cit/metallb-deploy.git'  // <---- Change this to match your cloned repository
-        KUBECONFIG = credentials('roseaw-225')   // <---- Change this to match your kubernetes cluster credentials
+        GITHUB_URL = 'https://github.com/valachmr/metalb_lab3.4.git'  // <---- Change this to match your cloned repository
+        KUBECONFIG = credentials('valachmr-225-sp26')   // <---- Change this to match your kubernetes cluster credentials
     }
 
     stages {
